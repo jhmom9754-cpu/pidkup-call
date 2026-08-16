@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pidkup-call &middot; callback queue</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">&#9742;</span>
+        <div>
+          <h1>pidkup-call</h1>
+          <p>Request a callback &mdash; we'll pick up as soon as an agent is free.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="card">
+        <h2>Request a callback</h2>
+        <form id="call-form" autocomplete="off">
+          <label>
+            Your name
+            <input name="name" type="text" placeholder="Ada Lovelace" required />
+          </label>
+          <label>
+            Phone number
+            <input name="phone" type="tel" placeholder="+1 555 010 2030" required />
+          </label>
+          <label>
+            Reason <span class="muted">(optional)</span>
+            <textarea name="reason" rows="3" placeholder="Question about my order"></textarea>
+          </label>
+          <button type="submit">Request callback</button>
+          <p id="form-msg" class="form-msg" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="queue-head">
+          <h2>Call queue</h2>
+          <span id="waiting-count" class="badge">0 waiting</span>
+        </div>
+        <ul id="call-list" class="call-list"></ul>
+        <p id="empty-state" class="muted empty">No callbacks yet.</p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

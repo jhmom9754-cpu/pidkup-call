@@ -1,0 +1,18 @@
+{
+  "name": "pidkup-call",
+  "version": "0.1.0",
+  "description": "A lightweight callback-request (call pickup) queue service.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
